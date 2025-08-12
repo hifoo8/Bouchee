@@ -7,7 +7,7 @@
   const clearBtn = document.getElementById('clear-cart');
   const stcNumberEl = document.getElementById('stc-number');
 
-  // Change this to your WhatsApp number with country code (e.g. 9665xxxxxxxx)
+  // Change this to your WhatsApp number with  country code (e.g. 9665xxxxxxxx)
   const WHATSAPP_PHONE = '966500000000';
   // Change STC Pay number shown to customers
   const STC_PAY_NUMBER = '0500000000';

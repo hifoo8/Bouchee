@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>متجر الماكارون</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>متجر الماكارون</h1>
+  </header>
+
+  <main class="layout">
+    <section id="products" class="product-grid">
+      <!-- المنتجات -->
+      <div class="product" data-name="كراميل مالح" data-price="6">
+        <img src="https://via.placeholder.com/400x300?text=%D9%83%D8%B1%D8%A7%D9%85%D9%8A%D9%84+%D9%85%D8%A7%D9%84%D8%AD" alt="كراميل مالح">
+        <h3>كراميل مالح</h3>
+        <p class="price">السعر: <span>6</span> ر.س</p>
+        <div class="controls">
+          <input type="number" min="1" value="1" />
+          <button class="add-btn">أضف للسلة</button>
+        </div>
+      </div>
+
+      <div class="product" data-name="ليمون" data-price="5">
+        <img src="https://via.placeholder.com/400x300?text=%D9%84%D9%8A%D9%85%D9%88%D9%86" alt="ليمون">
+        <h3>ليمون</h3>
+        <p class="price">السعر: <span>5</span> ر.س</p>
+        <div class="controls">
+          <input type="number" min="1" value="1" />
+          <button class="add-btn">أضف للسلة</button>
+        </div>
+      </div>
+
+      <!-- إضافة منتجات إضافية هنا -->
+    </section>
+
+    <aside id="cart" class="cart-panel">
+      <h2>سلة المشتريات</h2>
+      <ul id="cart-items" class="cart-items"></ul>
+      <p class="total-line"><strong>الإجمالي:</strong> <span id="total">0</span> ر.س</p>
+
+      <div class="payment">
+        <h3>طريقة الدفع</h3>
+        <p>تحويل عبر <strong>STC Pay</strong> إلى: <strong id="stc-number">0500000000</strong></p>
+        <p class="muted">بعد التحويل، أرفق صورة التحويل في رسالة الواتساب.</p>
+      </div>
+
+      <div class="cart-actions">
+        <button id="clear-cart" class="muted-btn">تفريغ السلة</button>
+        <button id="send-order" class="primary-btn">إرسال الطلب على واتساب</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>حقوق الملكية © متجر الماكارون</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
